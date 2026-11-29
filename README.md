@@ -16,7 +16,7 @@ python build_corpus.py
 
 4 783 lignes actuelles et 1 580 archives sont conservées. Parmi les lignes actuelles : 747 ont une normalisation, 8 une reformulation éditoriale, 4 020 reprennent encore le libellé de la source (`source-unreviewed`), et 8 sont signalées ambiguës et exclues du tirage. Les normalisations ne valent pas validation individuelle du sens. Les 17 doublons stricts restent dans le catalogue ; le mode intégral compte 4 758 cartes jouables.
 
-Les programmes et positions peuvent évoluer. Le corpus et les paraphrases ne garantissent ni l’exhaustivité ni la neutralité complète. Voir `AUDIT_CORPUS.md` pour les contrôles de provenance ; son chiffre historique de cartes jouables précède l’exclusion des huit lignes ambiguës.
+Les programmes et positions peuvent évoluer. Le corpus et les paraphrases ne garantissent ni l’exhaustivité ni la neutralité complète. Voir `AUDIT_CORPUS.md` pour les contrôles de provenance et les limites restantes.
 
 ## Publication
 
